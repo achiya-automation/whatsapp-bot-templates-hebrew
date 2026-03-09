@@ -1,0 +1,12 @@
+{
+  "name": "promotion_he",
+  "language": "he",
+  "category": "MARKETING",
+  "note": "IMPORTANT: Only send to customers who gave explicit opt-in consent (Israeli Anti-Spam Law תיקון 40)",
+  "components": [
+    {
+      "type": "BODY",
+      "text": "🎉 {{1}}\n\n{{2}}\n\n📅 בתוקף עד: {{3}}\n\nלתיאום / הזמנה — השב להודעה הזו.\n\n---\nלהסרה מרשימת התפוצה השב: הסר"
+    }
+  ]
+}

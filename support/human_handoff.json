@@ -1,0 +1,11 @@
+{
+  "name": "human_handoff_he",
+  "language": "he",
+  "category": "UTILITY",
+  "components": [
+    {
+      "type": "BODY",
+      "text": "מעביר אותך לנציג שירות 👤\n\nנציג ייצור איתך קשר בהקדם.\nבינתיים, הנה סיכום של מה ששאלת:\n\n{{1}}\n\nתודה על הסבלנות! 🙏"
+    }
+  ]
+}

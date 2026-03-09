@@ -1,0 +1,11 @@
+{
+  "name": "feedback_request_he",
+  "language": "he",
+  "category": "MARKETING",
+  "components": [
+    {
+      "type": "BODY",
+      "text": "שלום {{1}}! 😊\n\nתודה שהיית אצלנו היום.\nנשמח לשמוע — איך היה?\n\n⭐ דרגו את החוויה: 1-5\n\nאם נהניתם, נשמח לביקורת קצרה בגוגל: {{2}}\n\nתודה רבה! 🙏"
+    }
+  ]
+}

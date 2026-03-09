@@ -1,0 +1,21 @@
+{
+  "name": "reminder_24h_he",
+  "language": "he",
+  "category": "UTILITY",
+  "components": [
+    {
+      "type": "BODY",
+      "text": "🔔 תזכורת: יש לך תור מחר!\n\n📋 {{1}}\n📅 {{2}}\n⏰ {{3}}\n📍 {{4}}\n\nהשב 1 לאישור או 2 לשינוי תור.",
+      "example": {
+        "body_text": [["טיפול שיניים", "יום שני, 16 במרץ 2026", "14:00-14:45", "רח' הרצל 123, אשדוד"]]
+      }
+    },
+    {
+      "type": "BUTTONS",
+      "buttons": [
+        {"type": "QUICK_REPLY", "text": "מאשר ✓"},
+        {"type": "QUICK_REPLY", "text": "צריך לשנות"}
+      ]
+    }
+  ]
+}

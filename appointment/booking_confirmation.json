@@ -1,0 +1,22 @@
+{
+  "name": "booking_confirmation_he",
+  "language": "he",
+  "category": "UTILITY",
+  "components": [
+    {
+      "type": "BODY",
+      "text": "✅ התור שלך אושר!\n\n📋 {{1}}\n📅 {{2}}\n⏰ {{3}}\n📍 {{4}}\n\nצריך לשנות או לבטל? פשוט השב להודעה הזו.",
+      "example": {
+        "body_text": [["ייעוץ ראשוני", "יום ראשון, 15 במרץ 2026", "10:00-10:30", "רח' הרצל 123, אשדוד"]]
+      }
+    },
+    {
+      "type": "BUTTONS",
+      "buttons": [
+        {"type": "QUICK_REPLY", "text": "אישור ✓"},
+        {"type": "QUICK_REPLY", "text": "שינוי תור"},
+        {"type": "QUICK_REPLY", "text": "ביטול"}
+      ]
+    }
+  ]
+}
