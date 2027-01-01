@@ -86,19 +86,11 @@ These templates are designed to work with:
 - **WhatsApp Cloud API** — Meta's official cloud API
 - Any WhatsApp Business API provider
 
-## Real-World Results
-
-From deployments using these templates:
-- **40-60%** reduction in no-shows (appointment reminders)
-- **30-50%** improvement in lead conversion (qualification flow)
-- **3-5x** more Google reviews (feedback request template)
-- **70%+** reduction in "where is my order?" calls (status updates)
-
 ## About
 
 Created by **[Achiya Automation](https://achiya-automation.com)** — WhatsApp bot and business automation specialists based in Israel.
 
-- 50+ WhatsApp bot projects delivered
+- More than 100 automation projects since 2024
 - 5.0★ Google rating
 - Specializing in Israeli market (Hebrew, compliance, local integrations)
 
